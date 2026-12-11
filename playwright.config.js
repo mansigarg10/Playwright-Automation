@@ -32,7 +32,7 @@ export default defineConfig({
   use: {
     trace: 'retain-on-failure',
     browserName : "chromium",
-    headless : true,
+    headless : false,
     screenshot: 'only-on-failure',
     
   },
